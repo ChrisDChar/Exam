@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    background: #FAFAFA;
+    padding: 20px ;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menus{
+    display: flex;
+    list-style: none;
+}
+
+.menus a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #737373;
+    font-weight: 600;
+    transition: color 0.5s;
+}
+
+.menus a:hover {
+    color: black;
+}
+
+
+
+
+
+.hero {
+    background-image: url('./images/Home-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 150px;
+    margin-top: 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #252B42;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #737373;
+    margin-bottom: 40px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-1, .btn-2 {
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.5s;
+    border: 2px solid #23A6F0;
+}
+
+.btn-1 .btn-2 {
+    background: white;
+    color: #23A6F0;
+}
+
+
+.btn-1:hover, .btn-2:hover {
+    background: #FFA62B;
+    color: white;
+    border-color: #FFA62B;
+    transform: none;
+}
+
+
+
+
+.feats {
+    padding: 80px 0;
+    background: white;
+}
+
+.feats .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.feature-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 330px;
+    text-align: center;
+    box-shadow: 5 5px 15px #00000012;
+    transition: 0.5s;
+}
+
+.feature-box:hover {
+    background: #00A0C1;
+    box-shadow: 5 5px 15px #00000012;
+}
+
+.feature-box h3 {
+    color: #252B42;
+    margin-bottom: 15px;
+}
+
+.feature-box p {
+    color: #737373;
+}
+
+
+
+.about {
+    background: #FAFAFA;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.about h3 {
+    color: #252B42;
+    margin-bottom: 10px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 0 auto 60px;
+    color: #737373;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.stats-card {
+    background: white;
+    padding: 40px 30px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(67, 67, 67, 0.05);
+    transition: box-shadow 0.5s;
+}
+
+.stats-card:hover {
+    box-shadow: 0 10px 20px #00000040;
+}
+
+.stats-card h3 {
+    font-size: 42px;
+    color: #252B42;
+    margin-bottom: 10px;
+}
+
+.stats-card p {
+    color: #737373;
+    font-weight: 600;
+}
+
+
+.Subscribe-form {
+    background: #16697A;
+    background-size: cover;
+    text-align: center;
+}
+
+.Logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.Subscribe-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.Subscribe-form h3 {
+    color: #252B42;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.Subscribe-form form {
+    display: flex;
+    gap: 10px;
+}
+
+.Subscribe-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.Subscribe-form button {
+    background: #FFA62B;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+
+.f00ter {
+    padding: 50px;
+    background: #252B42;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-parts h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-parts ul {
+    list-style: none;
+}
+
+.footer-parts li {
+    margin-bottom: 10px;
+}
+
+.footer-parts a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: color 0.5s;
+}
+
+.footer-parts a:hover {
+    color: #23A6F0;
+}
